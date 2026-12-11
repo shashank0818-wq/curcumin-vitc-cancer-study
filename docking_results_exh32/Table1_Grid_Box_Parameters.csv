@@ -1,0 +1,5 @@
+Target_Protein,Binding_Site,Site_Type,Center_X,Center_Y,Center_Z,Size_X,Size_Y,Size_Z,Box_Volume_A3,Exhaustiveness
+TNF_alpha_trimer,Orthosteric_Trimer_Cavity,Orthosteric,1.672,4.793,0.664,27.41,28.15,26.72,20616.9,32
+TNF_alpha_trimer,Allosteric_TNFR_Interface_AB,Allosteric,-6.416,2.156,5.07,30.0,30.0,30.0,27000.0,32
+p21_CDK4_CyclinD1_complex,Orthosteric_CDK4_ATP,Orthosteric,20.402,12.383,4.209,30.0,26.61,26.43,21099.1,32
+p21_CDK4_CyclinD1_complex,Allosteric_p21_CDK4_Interface,Allosteric,14.017,-7.14,-2.102,30.0,30.0,30.0,27000.0,32

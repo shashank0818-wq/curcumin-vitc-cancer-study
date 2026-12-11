@@ -1,0 +1,16 @@
+name: hl60_docking
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - openpyxl
+  - requests
+  - openbabel
+  - pip
+  - pip:
+      - pdb2pqr

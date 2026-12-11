@@ -1,0 +1,32 @@
+2026-12-03 09:48:44,108 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-03 09:48:44,108 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-03 09:48:44,108 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-03 09:48:44,108 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-03 09:48:44,108 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-03 09:48:44,156 INFO:main.py:814:main_driver:Loading molecule: folded_models/TNF_alpha_trimer_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb
+2026-12-03 09:48:44,169 INFO:main.py:817:main_driver:Dropping water from structure.
+2026-12-03 09:48:44,171 INFO:main.py:819:main_driver:Setting up molecule.
+2026-12-03 09:48:44,182 INFO:main.py:451:setup_molecule:Created biomolecule object with 471 residues and 3675 atoms.
+2026-12-03 09:48:44,182 INFO:main.py:823:main_driver:Setting termini states for biomolecule chains.
+2026-12-03 09:48:44,192 INFO:main.py:652:non_trivial:Loading forcefield.
+2026-12-03 09:48:44,202 INFO:main.py:656:non_trivial:Loading hydrogen topology definitions.
+2026-12-03 09:48:44,204 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU A 157
+2026-12-03 09:48:44,205 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU B 157
+2026-12-03 09:48:44,206 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU C 157
+2026-12-03 09:48:44,207 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU A 157
+2026-12-03 09:48:44,208 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU B 157
+2026-12-03 09:48:44,209 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU C 157
+2026-12-03 09:48:44,209 INFO:main.py:666:non_trivial:Attempting to repair 3 missing atoms in biomolecule.
+2026-12-03 09:48:44,210 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU A 157
+2026-12-03 09:48:44,211 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU B 157
+2026-12-03 09:48:44,211 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue LEU C 157
+2026-12-03 09:48:44,212 INFO:biomolecule.py:1088:repair_heavy:Added atom OXT to residue LEU A 157 at coordinates -3.431, 17.885, 6.859
+2026-12-03 09:48:44,213 INFO:biomolecule.py:1088:repair_heavy:Added atom OXT to residue LEU B 157 at coordinates 2.152, 18.679, 5.144
+2026-12-03 09:48:44,214 INFO:biomolecule.py:1088:repair_heavy:Added atom OXT to residue LEU C 157 at coordinates 0.984, 16.337, 10.424
+2026-12-03 09:48:44,214 INFO:main.py:671:non_trivial:Updating disulfide bridges.
+2026-12-03 09:48:44,216 INFO:main.py:699:non_trivial:Adding hydrogens to biomolecule.
+2026-12-03 09:48:44,609 INFO:main.py:704:non_trivial:Optimizing hydrogen bonds
+2026-12-03 09:48:45,540 INFO:main.py:716:non_trivial:Applying force field to biomolecule states.
+2026-12-03 09:48:45,545 INFO:main.py:763:non_trivial:Regenerating headers.
+2026-12-03 09:48:45,546 INFO:main.py:788:non_trivial:Regenerating PDB lines.
+2026-12-03 09:48:45,582 WARNING:main.py:345:print_pqr:Ignoring 390 header lines in output.
